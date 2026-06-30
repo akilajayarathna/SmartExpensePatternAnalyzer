@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartExpensePatternAnalyzer", "SmartExpensePatternAnalyzer.csproj", "{45476A2B-CE51-4712-BB72-766D4F0F6E15}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{45476A2B-CE51-4712-BB72-766D4F0F6E15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45476A2B-CE51-4712-BB72-766D4F0F6E15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45476A2B-CE51-4712-BB72-766D4F0F6E15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45476A2B-CE51-4712-BB72-766D4F0F6E15}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD11F26C-5E4D-4576-87A9-A6644701F520}
+	EndGlobalSection
+EndGlobal

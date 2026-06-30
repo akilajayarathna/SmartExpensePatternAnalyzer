@@ -1,0 +1,21 @@
+# Visual Studio build folders
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# NuGet packages folder (will be restored automatically)
+packages/
+
+# Output files
+*.exe
+*.pdb
+
+# OS files
+Thumbs.db
+.DS_Store
